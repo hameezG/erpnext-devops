@@ -10,3 +10,4 @@ how the ERP itself is configured for a business.
 
 ## Progress
 Work in progress. I'll add details here as I build each part.
+

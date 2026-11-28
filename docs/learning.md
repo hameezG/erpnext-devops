@@ -1,0 +1,1 @@
+1- I learned that using aws cli is better than using UI, it has more features and less chance of a wrong click
