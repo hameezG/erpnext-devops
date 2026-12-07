@@ -1,1 +1,2 @@
 1- I learned that using aws cli is better than using UI, it has more features and less chance of a wrong click
+2- So ErpNext has many override files that can used with docker command to lanuch each feature  
