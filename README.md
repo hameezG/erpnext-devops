@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # erpnext-devops
 
 A DevOps project built around ERPNext, an open-source ERP system.
@@ -12,7 +11,6 @@ how the ERP itself is configured for a business.
 ## Progress
 Work in progress. I'll add details here as I build each part.
 
-=======
 # erpnext-devops
 
 A DevOps project built around ERPNext, an open-source ERP system.
@@ -65,4 +63,9 @@ I created `erpnext-db-1b` in the wrong AZ (2a instead of 2b), which would have b
 - [ ] RDS, encryption, backups
 - [ ] Monitoring
 - [ ] Rebuild everything in Terraform
->>>>>>> db0dbe12959490a484f159ed4c98204c99c5559a
+
+
+
+
+**Commmands**
+- aws ec2 describe-subnets   --query "Subnets[*].{ID:SubnetId,VPC:VpcId,CIDR:CidrBlock,AZ:AvailabilityZone,AvailableIPs:AvailableIpAddressCount}"   --output table
