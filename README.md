@@ -69,3 +69,6 @@ I created `erpnext-db-1b` in the wrong AZ (2a instead of 2b), which would have b
 
 **Commmands**
 - aws ec2 describe-subnets   --query "Subnets[*].{ID:SubnetId,VPC:VpcId,CIDR:CidrBlock,AZ:AvailabilityZone,AvailableIPs:AvailableIpAddressCount}"   --output table
+
+- aws ssm start-session --target i-'instanceid'
+- docker compose -f file up
