@@ -72,3 +72,6 @@ I created `erpnext-db-1b` in the wrong AZ (2a instead of 2b), which would have b
 
 - aws ssm start-session --target i-'instanceid'
 - docker compose -f file up
+
+#### Excellent cmd to name your containers nicely
+- docker compose -p erpnext -f compose.custom.yaml up -d
