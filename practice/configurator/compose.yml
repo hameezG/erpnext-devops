@@ -1,0 +1,21 @@
+services:
+  configurator:
+    image: alpine
+    command: sh -c 'echo hello > /data/message.txt'
+    volumes:
+      - shared:/data
+    depends_on:
+      configurator:
+        condition: service_completed_successfully
+
+  app:
+    image: alpine
+    command: sh -c 'cat /data/message.txt; sleep 3600'
+    volumes:
+      - shared:/data
+    depends_on:
+      configurator:
+        condition: service_completed_successfully
+
+volumes:
+  shared:
